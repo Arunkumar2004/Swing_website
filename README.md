@@ -1,38 +1,13 @@
-# SWING — Aerospace | Defence | Innovation
+# SWING website
 
-Simple static website. No build step, no framework — just HTML/CSS/JS.
+Static site: no build step, no framework. HTML, CSS and a little JavaScript.
 
-## Folder structure
 ```
-swing-site/
-  index.html      → all page content/sections
-  style.css       → design system (colors, type, layout)
-  script.js       → mobile nav + scroll reveal
-  images/
-    logo.jpeg     → your logo (already added)
-    (add your own photos here — see placeholders below)
+index.html          all page content (generated from _src/website.py in the brand kit)
+style.css           brand tokens at the top: colours and fonts from the SWING Brand Book
+script.js           mobile menu, one gentle reveal, footer year
+images/brand/       logo SVGs, favicon, share image
 ```
 
-## Replace placeholders
-Open `index.html` and look for `<div class="placeholder" ...>` blocks —
-each has a `data-label` telling you what image goes there and the
-suggested filename. To swap one in:
-1. Drop your image into `images/` (e.g. `images/hero-visual.jpg`)
-2. Replace the placeholder div with: `<img src="images/hero-visual.jpg" alt="...">`
-
-## Deploy to Vercel (free)
-**Option A — no install, drag & drop:**
-1. Go to vercel.com → New Project → "Deploy" → drag the `swing-site` folder in.
-
-**Option B — CLI:**
-```bash
-npm i -g vercel
-cd swing-site
-vercel
-```
-Vercel auto-detects it as a static site — no config needed.
-
-## To edit tomorrow
-- Colors/fonts/spacing → `style.css` (`:root` block at the top has all the tokens)
-- Text content, sections, nav links → `index.html`
-- Add real program names, careers link, contact email where marked
+To change text: edit `index.html` directly, or edit `_src/website.py` in the brand kit and re-run it.
+Brand rules: black #0A0B0D, Swing Amber #FFB020, Space Grotesk / Inter / IBM Plex Mono. No blue.

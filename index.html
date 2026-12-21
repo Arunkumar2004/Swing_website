@@ -3,152 +3,218 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SWING — Aerospace | Defence | Innovation</title>
-<link rel="icon" href="images/white_logo.png" type="image/png">
+<title>SWING — Defending life at every altitude</title>
+<meta name="description" content="Swing Defence and Aerospace builds AI-enabled defence, aerospace and space systems designed to protect human life. Founded in Chennai, India.">
+<meta property="og:title" content="SWING — Defending life at every altitude">
+<meta property="og:description" content="AI-enabled defence, aerospace and space systems designed to protect human life.">
+<meta property="og:image" content="images/brand/share-image.png">
+<meta name="theme-color" content="#0A0B0D">
+<script>try{var t=localStorage.getItem("swing-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="icon" href="images/brand/favicon-32.png" type="image/png">
+<link rel="apple-touch-icon" href="images/brand/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- NAV -->
-<header class="nav" id="top">
-  <a href="#top" class="brand">
-    <img src="images/white_logo.png" alt="SWING logo" class="brand-mark">
-    <span class="brand-word">SWING</span>
-  </a>
-  <nav class="nav-links">
-    <a href="#build">Capabilities</a>
-    <a href="#rd">R&amp;D</a>
-    <a href="#programs">Programs</a>
-    <a href="#careers">Careers</a>
-  </nav>
-  <a href="#collab" class="nav-cta">Work with us</a>
-  <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+<header class="nav" id="nav">
+  <a href="#top" aria-label="SWING Defence and Aerospace, home"><span class="brand"><img src="images/brand/swing-mark-on-dark.svg" alt=""><span class="wm-text"><span class="wm">SWING</span></span></span></a>
+  <nav class="nav-links" id="navLinks" aria-label="Main"><a href="#programs">Programs</a><a href="#projects">Projects</a><a href="#technology">Technology</a><a href="#about">About</a><a href="#founder">Founder</a><a href="#contact" class="only-mobile">Contact</a></nav>
+  <button class="theme-btn" id="themeBtn" aria-label="Switch to light theme"><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+  <a href="#contact" class="nav-cta">Contact</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
 </header>
 
+<main id="top">
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-grid" aria-hidden="true"></div>
-  <p class="eyebrow">AEROSPACE · DEFENCE · INNOVATION</p>
-  <h1>Engineering the future<br>of flight and defence.</h1>
-  <p class="hero-sub">SWING builds aerospace and autonomous defence systems —
-    from propulsion to guidance — designed and tested in India.</p>
-  <div class="hero-actions">
-    <a href="#programs" class="btn btn-primary">Explore Technology</a>
-    <a href="#collab" class="btn btn-ghost">Partner with us</a>
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <p class="hero-badge"><span class="dot"></span>Program D1 in development · Chennai, India</p>
+      <h1 class="hero-title"><span class="line"><span>Defending life</span></span><span class="line"><span>at every <em>altitude.</em></span></span></h1>
+      <p class="lead">Swing Defence and Aerospace builds AI-enabled defence, aerospace and space systems with one purpose: to protect human life.</p>
+      <div class="hero-actions"><a href="#programs" class="btn btn-primary">Our programs <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 L17 7 M9 7 H17 V15"/></svg></a><a href="#contact" class="btn btn-ghost">Partner with us</a></div>
+    </div>
+    <figure class="hero-visual"><canvas id="engine" role="img" aria-label="Animated 3D wireframe of a liquid rocket engine firing"></canvas></figure>
   </div>
-  <div class="hero-visual">
-  <img 
-    src="images/bar_image.png" 
-    alt="Aerospace and defence systems"
-  >
-</div>
-</section>
-
-<!-- WHAT WE BUILD -->
-<section id="build" class="section">
-  <p class="section-eyebrow">01 — WHAT WE BUILD</p>
-  <h2>Three disciplines. One system.</h2>
-  <div class="pillars">
-    <div class="pillar">
-      <span class="pillar-mark"></span>
-      <h3>Aerospace</h3>
-      <p>Airframes, launch vehicles and flight systems engineered for reliability under extreme conditions.</p>
-      <div class="placeholder placeholder-sm" data-label="ADD IMAGE — aerospace.jpg"></div>
-    </div>
-    <div class="pillar">
-      <span class="pillar-mark"></span>
-      <h3>Propulsion</h3>
-      <p>Propulsion systems built in-house and validated through rigorous static and flight testing.</p>
-      <div class="placeholder placeholder-sm" data-label="ADD IMAGE — propulsion.jpg"></div>
-    </div>
-    <div class="pillar">
-      <span class="pillar-mark"></span>
-      <h3>Autonomy</h3>
-      <p>Guidance, navigation and autonomous control software for defence and unmanned platforms.</p>
-      <div class="placeholder placeholder-sm" data-label="ADD IMAGE — autonomy.jpg"></div>
-    </div>
+  <div class="wrap hero-facts">
+    <div><b>2025</b><span>Founded in Chennai</span></div>
+    <div><b>Defend · Fly · Explore</b><span>Three horizons</span></div>
+    <div><b>SWING i</b><span>AI inside every system</span></div>
+    <div><b>Human in command</b><span>Always</span></div>
   </div>
 </section>
 
-<!-- R&D -->
-<section id="rd" class="section section-alt">
-  <p class="section-eyebrow">02 — R&amp;D</p>
-  <h2>Research to flight, on one line.</h2>
-  <div class="process">
-    <div class="process-step">
-      <span class="step-index">Research</span>
-      <p>Concept design, simulation and materials work.</p>
-    </div>
-    <div class="process-line"></div>
-    <div class="process-step">
-      <span class="step-index">Prototype</span>
-      <p>Rapid iteration from bench to sub-scale hardware.</p>
-    </div>
-    <div class="process-line"></div>
-    <div class="process-step">
-      <span class="step-index">Test</span>
-      <p>Ground, static and flight qualification.</p>
-    </div>
-    <div class="process-line"></div>
-    <div class="process-step">
-      <span class="step-index">Deploy</span>
-      <p>Production and integration with partners.</p>
-    </div>
+<!-- BELIEF -->
+<section class="section belief" id="belief">
+  <div class="wrap reveal">
+    <p class="kicker">Our belief</p>
+    <h2 class="statement">Most defence companies measure power by what they can destroy. <span>We measure it by what we can protect.</span></h2>
+    <p class="belief-sign">Higher technology. Deeper humanity.</p>
+  </div>
+</section>
+
+<!-- DOMAINS -->
+<section class="section domains" id="horizons">
+  <div class="wrap">
+    <div class="head-row reveal"><div><p class="kicker">What we build</p><h2>Three horizons.<br>One AI layer.</h2></div>
+      <p class="sub">What we learn at one altitude powers the next: from the ground we defend, to the sky, to space.</p></div>
+    <div class="tiles"><a class="tile keep-dark reveal" href="#programs" style="--d:0ms">
+  <img src="images/visuals/sensor-terrain.jpg" alt="" loading="lazy"><span class="tile-shade"></span>
+  <span class="tile-top"><span class="ico" aria-hidden="true"><svg viewBox="0 0 64 64" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M32 6 L54 14 V30 C54 44 44 54 32 58 C20 54 10 44 10 30 V14 Z"/><path d="M20 34 H44"/><circle cx="32" cy="34" r="4" fill="currentColor"/></svg></span><span class="tile-when">Now</span></span>
+  <span class="tile-body"><h3>Defend</h3><p>Protective defence systems that detect, warn and shield, keeping people out of harm's way.</p></span><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 L17 7 M9 7 H17 V15"/></svg></a><a class="tile keep-dark reveal" href="#projects" style="--d:80ms">
+  <img src="images/visuals/airframe-cloud.jpg" alt="" loading="lazy"><span class="tile-shade"></span>
+  <span class="tile-top"><span class="ico" aria-hidden="true"><svg viewBox="0 0 64 64" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 44 C22 40 36 30 58 12"/><path d="M30 33 L40 46 L46 44 L40 26"/><path d="M6 54 H58" stroke-dasharray="3 4"/></svg></span><span class="tile-when">Next</span></span>
+  <span class="tile-body"><h3>Fly</h3><p>Airframes, flight systems and propulsion engineered for extreme conditions.</p></span><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 L17 7 M9 7 H17 V15"/></svg></a><a class="tile keep-dark reveal" href="#projects" style="--d:160ms">
+  <img src="images/visuals/orbits.jpg" alt="" loading="lazy"><span class="tile-shade"></span>
+  <span class="tile-top"><span class="ico" aria-hidden="true"><svg viewBox="0 0 64 64" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-30 30 28)"><path d="M12 24 L44 20 V36 L12 32 Z"/><rect x="44" y="18" width="7" height="20" rx="1.5"/></g><path d="M28 34 L20 58 M28 34 L36 58"/><circle cx="28" cy="34" r="2.5" fill="currentColor"/></svg></span><span class="tile-when">Future</span></span>
+  <span class="tile-body"><h3>Explore</h3><p>Space research toward missions beyond orbit and, one day, deep-space travel.</p></span><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 L17 7 M9 7 H17 V15"/></svg></a><a class="tile keep-dark reveal" href="#technology" style="--d:240ms">
+  <img src="images/visuals/sensor-fusion.jpg" alt="" loading="lazy"><span class="tile-shade"></span>
+  <span class="tile-top"><span class="ico" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M32 6 L54.5 19 V45 L32 58 L9.5 45 V19 Z"/><circle cx="32" cy="32" r="9"/><circle cx="32" cy="32" r="2.6" fill="currentColor" stroke="none"/><path d="M32 6 V23 M54.5 45 L39.8 36.5 M9.5 45 L24.2 36.5"/></svg></span><span class="tile-when">Inside all three</span></span>
+  <span class="tile-body"><h3>SWING i</h3><p>Our AI layer: perception, sensor fusion, navigation and decision support.</p></span><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 L17 7 M9 7 H17 V15"/></svg></a></div>
   </div>
 </section>
 
 <!-- PROGRAMS -->
-<section id="programs" class="section">
-  <p class="section-eyebrow">03 — PROGRAMS</p>
-  <h2>Active programs.</h2>
-  <div class="programs-grid">
-    <div class="card">
-      <div class="placeholder placeholder-card" data-label="ADD IMAGE — program-01.jpg"></div>
-      <h3>Program One</h3>
-      <p>One-line description of what this program is and its current stage.</p>
+<section class="program keep-dark" id="programs">
+  <div class="program-media"><img src="images/visuals/sensor-terrain.jpg" alt="" loading="lazy"></div>
+  <div class="wrap program-inner">
+    <div class="program-copy reveal">
+      <p class="kicker">Programs · Defend</p>
+      <h2>Program D1</h2>
+      <p class="program-sub">Protective defence system</p>
+      <p class="sub">Our first program, built to detect, track and stop threats while keeping people out of harm's way. Technical details are shared with qualified government and industry partners under NDA.</p>
+      <a href="mailto:contact@swingaero.com?subject=Program%20D1%20briefing" class="btn btn-primary">Request a briefing <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 L17 7 M9 7 H17 V15"/></svg></a>
     </div>
-    <div class="card">
-      <div class="placeholder placeholder-card" data-label="ADD IMAGE — program-02.jpg"></div>
-      <h3>Program Two</h3>
-      <p>One-line description of what this program is and its current stage.</p>
+    <dl class="specs reveal">
+      <div><dt>Status</dt><dd>In development</dd></div>
+      <div><dt>Horizon</dt><dd>Defend</dd></div>
+      <div><dt>AI</dt><dd>SWING i</dd></div>
+      <div><dt>Access</dt><dd>Under NDA</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section projects" id="projects">
+  <div class="wrap">
+    <div class="head-row reveal"><div><p class="kicker">Projects</p><h2>Research tracks.</h2></div>
+      <div class="rail-ctrl"><p class="sub">The engineering behind our next systems.</p>
+        <button class="rail-btn" data-dir="-1" aria-label="Previous project">←</button><button class="rail-btn" data-dir="1" aria-label="Next project">→</button></div></div>
+    <div class="rail" id="rail" tabindex="0" aria-label="Projects, scroll sideways"><article class="card">
+  <div class="card-top"><span>SWING i · Fly</span><span class="amber">Research</span></div>
+  <div class="card-img"><img src="images/visuals/sensor-fusion.jpg" alt="" loading="lazy"></div>
+  <h3>Autonomous navigation</h3><p class="sub">Guidance and control software that lets unmanned platforms move safely on their own.</p>
+  <ul><li>Path planning around people and terrain</li><li>Sensor-based positioning</li><li>Safe fallback behaviour</li></ul>
+  <div class="card-foot"><b>Fly</b><span class="amber">Track 01</span></div></article><article class="card">
+  <div class="card-top"><span>SWING i</span><span class="amber">Research</span></div>
+  <div class="card-img"><img src="images/visuals/edge-compute.jpg" alt="" loading="lazy"></div>
+  <h3>Edge AI compute</h3><p class="sub">Perception and fusion models that run on board, with no link to the cloud.</p>
+  <ul><li>On-board perception models</li><li>Low-power flight hardware</li><li>Works without a network</li></ul>
+  <div class="card-foot"><b>SWING i</b><span class="amber">Track 02</span></div></article><article class="card">
+  <div class="card-top"><span>Fly</span><span class="amber">Research</span></div>
+  <div class="card-img"><img src="images/visuals/propulsion.jpg" alt="" loading="lazy"></div>
+  <h3>In-house propulsion</h3><p class="sub">Fan and propulsion stage studies for our future airframes.</p>
+  <ul><li>Fan stage design</li><li>Test-bench studies</li><li>Built for our own airframes</li></ul>
+  <div class="card-foot"><b>Fly</b><span class="amber">Track 03</span></div></article><article class="card">
+  <div class="card-top"><span>Fly</span><span class="amber">Research</span></div>
+  <div class="card-img"><img src="images/visuals/airframe-cloud.jpg" alt="" loading="lazy"></div>
+  <h3>Concept airframe</h3><p class="sub">Flying-wing study models to test aerodynamics and structures.</p>
+  <ul><li>Flying-wing studies</li><li>Aerodynamics and structures</li><li>Sub-scale models</li></ul>
+  <div class="card-foot"><b>Fly</b><span class="amber">Track 04</span></div></article><article class="card">
+  <div class="card-top"><span>Explore</span><span class="amber">Research</span></div>
+  <div class="card-img"><img src="images/visuals/orbits.jpg" alt="" loading="lazy"></div>
+  <h3>Space research</h3><p class="sub">Trajectory and mission studies for the long-term space program.</p>
+  <ul><li>Trajectory studies</li><li>Mission concepts</li><li>Long-term program</li></ul>
+  <div class="card-foot"><b>Explore</b><span class="amber">Track 05</span></div></article></div>
+  </div>
+</section>
+
+<!-- TECHNOLOGY / SWING i -->
+<section class="section tech" id="technology">
+  <div class="wrap">
+    <div class="head-row reveal"><div><p class="kicker">Technology</p><h2>SWING i. AI inside<br>every system.</h2></div>
+      <p class="sub">Our in-house AI lets a defence system see a threat early, an aircraft fly itself safely and a spacecraft decide far from Earth. People decide. Always.</p></div>
+    <div class="tech-grid">
+      <figure class="tech-img reveal"><img src="images/visuals/edge-compute.jpg" alt="" loading="lazy"></figure>
+      <div class="ai-list reveal"><div class="ai-row"><h3>Perception</h3><p class="sub">See and classify objects from cameras, radar and other sensors.</p></div><div class="ai-row"><h3>Sensor fusion</h3><p class="sub">Combine many sensors into one trusted picture.</p></div><div class="ai-row"><h3>Autonomous navigation</h3><p class="sub">Guide platforms that fly and move on their own, safely.</p></div><div class="ai-row"><h3>Decision support</h3><p class="sub">Recommend and explain. A person always decides.</p></div></div>
     </div>
-    <div class="card">
-      <div class="placeholder placeholder-card" data-label="ADD IMAGE — program-03.jpg"></div>
-      <h3>Program Three</h3>
-      <p>One-line description of what this program is and its current stage.</p>
+    <div class="promises reveal">
+      <h3>Our five responsible-AI promises</h3>
+      <ol><li><b>Human in command</b><span>Any use of force stays under human control.</span></li><li><b>Protect by design</b><span>Built first to detect, warn and shield.</span></li><li><b>Explainable</b><span>Operators see why the system recommends what it does.</span></li><li><b>Tested at the edge</b><span>Proven in the harshest conditions before anyone relies on it.</span></li><li><b>Secure and sovereign</b><span>Models, data and code developed and kept secure in India.</span></li></ol>
     </div>
   </div>
 </section>
 
-<!-- COLLABORATION CTA -->
-<section id="collab" class="collab">
-  <h2>Build the future with us.</h2>
-  <p>We partner with government agencies, defence primes and research institutions.</p>
-  <a href="mailto:contact@swingaero.com" class="btn btn-primary">Get in touch</a>
+<!-- PROCESS -->
+<section class="section process" id="process">
+  <div class="wrap">
+    <div class="head-row reveal"><div><p class="kicker">How we work</p><h2>Research to flight,<br>on one line.</h2></div>
+      <p class="sub">Everything is designed, built and tested in-house in Chennai.</p></div>
+    <div class="steps reveal"><div class="step"><span class="step-n">01</span><h3>Research</h3><p>Concept design, simulation and materials work.</p></div><div class="step"><span class="step-n">02</span><h3>Prototype</h3><p>Rapid iteration from bench to sub-scale hardware.</p></div><div class="step"><span class="step-n">03</span><h3>Test</h3><p>Ground, static and flight qualification.</p></div><div class="step"><span class="step-n">04</span><h3>Deploy</h3><p>Production and integration with partners.</p></div></div>
+  </div>
 </section>
 
-<!-- CAREERS -->
-<section id="careers" class="section careers">
-  <p class="section-eyebrow">04 — CAREERS</p>
-  <h2>Engineers. Researchers. Builders.</h2>
-  <p class="careers-sub">We're hiring across propulsion, avionics, software and manufacturing.</p>
-  <a href="#" class="btn btn-ghost">View open roles</a>
+<!-- ABOUT -->
+<section class="section about light" id="about">
+  <div class="wrap">
+    <div class="head-row reveal"><div><p class="kicker">About</p><h2>Built in Chennai.<br>Built for every altitude.</h2></div>
+      <p class="sub">Swing Defence and Aerospace is an MSME-registered company of six engineers working across defence systems, autonomy, avionics, software and manufacturing.</p></div>
+    <div class="facts reveal"><div class="fact"><b>2025</b><span>Founded</span></div><div class="fact"><b>6</b><span>Engineers</span></div><div class="fact"><b>1</b><span>Active program</span></div><div class="fact"><b>3</b><span>Horizons</span></div></div>
+    <div class="about-grid">
+      <div class="statements reveal">
+        <div><p class="kicker">Vision</p><p class="big">To become a world-class defence and aerospace company that protects humanity on Earth and carries it to the stars.</p></div>
+        <div><p class="kicker">Mission</p><p class="big">We design and build AI-enabled defence, aerospace and space systems whose first purpose is to protect human life.</p></div>
+      </div>
+      <div class="values reveal"><p class="kicker">Values</p><div class="value"><b>Life first</b><span>Every system is judged by the lives it protects.</span></div><div class="value"><b>Protect, never destroy</b><span>Our technology stops threats. It never targets people.</span></div><div class="value"><b>Engineering without limits</b><span>World-class technology, built and tested in India.</span></div><div class="value"><b>Built to endure</b><span>Made for the harshest conditions, on Earth and in space.</span></div><div class="value"><b>Think in centuries</b><span>We build for today and for the generations after us.</span></div></div>
+    </div>
+  </div>
 </section>
 
-<!-- FOOTER -->
+<!-- FOUNDER -->
+<section class="section founder" id="founder">
+  <div class="wrap">
+    <div class="founder-card reveal">
+      <div class="founder-note">
+        <p class="kicker">Founder</p>
+        <h2>A note from the founder.</h2>
+        <p class="sub">“I started SWING to build defence technology that saves people, never one that destroys them. We design, build and test in India, and we measure every system by the lives it protects. From the ground to the stars.”</p>
+        <div class="founder-sign"><b>Arunkumar</b><span>Founder &amp; CEO · Swing Defence and Aerospace</span></div>
+      </div>
+      <figure class="founder-photo keep-dark">
+        <img src="images/founder/arunkumar.jpg" alt="Arunkumar, Founder and CEO of Swing Defence and Aerospace">
+        <figcaption><span>Chennai, India</span><a href="mailto:contact@swingaero.com?subject=For%20Arunkumar">Write to the founder <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 L17 7 M9 7 H17 V15"/></svg></a></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact keep-dark" id="contact">
+  <div class="contact-media"><img src="images/visuals/orbits.jpg" alt="" loading="lazy"></div>
+  <div class="wrap contact-inner reveal">
+    <p class="kicker">Partner with us</p>
+    <h2 class="contact-title">Swing the sky<br>toward life.</h2>
+    <p class="lead sub">Government, armed forces, defence primes, research institutions and investors: if you are building India's future in defence and aerospace, let's talk.</p>
+    <div class="contact-list">
+      <a href="mailto:contact@swingaero.com"><span class="ico" aria-hidden="true"><svg viewBox="0 0 64 64" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="14" width="48" height="36" rx="3"/><path d="M8 18 L32 36 L56 18"/></svg></span><span><small>Email</small>contact@swingaero.com</span></a>
+      <a href="tel:+919842666957"><span class="ico" aria-hidden="true"><svg viewBox="0 0 64 64" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="6" width="24" height="52" rx="5"/><path d="M28 12 H36"/><circle cx="32" cy="50" r="2.5" fill="currentColor"/></svg></span><span><small>Phone</small>+91 98426 66957</span></a>
+      <div><span class="ico" aria-hidden="true"><svg viewBox="0 0 64 64" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M32 58 C32 58 50 40 50 26 C50 16 42 8 32 8 C22 8 14 16 14 26 C14 40 32 58 32 58 Z"/><circle cx="32" cy="26" r="6" fill="currentColor"/></svg></span><span><small>Office</small>Chennai, Tamil Nadu, India</span></div>
+    </div>
+  </div>
+</section>
+</main>
+
 <footer class="footer">
-  <div class="footer-top">
-    <img src="images/white_logo.png" alt="SWING logo" class="footer-mark">
-    <div class="footer-links">
-      <a href="#build">Capabilities</a>
-      <a href="#rd">R&amp;D</a>
-      <a href="#programs">Programs</a>
-      <a href="#careers">Careers</a>
+  <div class="wrap">
+    <div class="footer-top">
+      <a href="#top" aria-label="Back to top"><span class="brand brand-lg"><img src="images/brand/swing-mark-on-dark.svg" alt=""><span class="wm-text"><span class="wm">SWING</span><span class="wm-sub">Defence and Aerospace</span></span></span></a>
+      <nav aria-label="Footer"><a href="#programs">Programs</a><a href="#projects">Projects</a><a href="#technology">Technology</a><a href="#about">About</a><a href="#founder">Founder</a><a href="#contact">Contact</a></nav>
     </div>
+    <div class="footer-bottom"><span>© <span id="year">2026</span> Swing Defence and Aerospace · MSME registered · Chennai, India</span><span>Defending life at every altitude.</span></div>
   </div>
-  <p class="footer-bottom">© 2026 SWING Aerospace. All rights reserved.</p>
 </footer>
 
 <script src="script.js"></script>
